@@ -16,7 +16,7 @@ Walk near a facility and see what it reported releasing — the radar layer is t
 
 ## Version
 
-**Volume One — launches Friday, November 20, 2026.** Free Android app, free on GitHub at launch.
+**Volume One — launched Friday, November 20, 2026.** Free Android app — every app in the series lives on the hub: https://afnuke.github.io/groundtruth-privacy/hub/
 
 ---
 
